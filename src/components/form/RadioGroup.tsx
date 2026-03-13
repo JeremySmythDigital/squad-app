@@ -59,7 +59,7 @@ export function RadioGroup<T extends FieldValues>({
                 <div className="flex-1">
                   <span className="font-medium text-gray-900">{option.label}</span>
                   {option.description && (
-                    <p className="text-sm text-gray-500">{option.description}</p>
+                    <p className="text-sm text-gray-600 dark:text-gray-400">{option.description}</p>
                   )}
                 </div>
               </label>

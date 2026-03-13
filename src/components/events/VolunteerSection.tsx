@@ -118,7 +118,7 @@ export function VolunteerSection({ eventId, canManage }: VolunteerSectionProps) 
       {isLoading ? (
         <div className="animate-pulse h-24 rounded-lg bg-gray-100"></div>
       ) : slots.length === 0 ? (
-        <div className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-6 text-center text-sm text-gray-500">
+        <div className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-6 text-center text-sm text-gray-600 dark:text-gray-400">
           No volunteer slots yet.
         </div>
       ) : (
@@ -131,7 +131,7 @@ export function VolunteerSection({ eventId, canManage }: VolunteerSectionProps) 
                 <div className="flex items-start justify-between gap-3">
                   <div>
                     <p className="font-medium text-text">{slot.role}</p>
-                    <p className="text-sm text-gray-500">
+                    <p className="text-sm text-gray-600 dark:text-gray-400">
                       {slot.profiles?.full_name || 'Open slot'}
                     </p>
                   </div>

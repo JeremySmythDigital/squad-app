@@ -109,7 +109,7 @@ export function LoginForm() {
             </svg>
           </div>
           <h1 className="text-4xl font-display font-bold text-text tracking-tight">Squad</h1>
-          <p className="mt-2 text-sm text-gray-600">Your team, organized.</p>
+          <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">Your team, organized.</p>
         </div>
 
         {/* Login form */}
@@ -206,7 +206,7 @@ export function LoginForm() {
           )}
 
           <div className="mt-6 text-center">
-            <p className="text-sm text-gray-600">
+            <p className="text-sm text-gray-700 dark:text-gray-300">
               Don't have an account?{' '}
               <Link
                 to="/signup"

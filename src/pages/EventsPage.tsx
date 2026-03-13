@@ -61,7 +61,7 @@ export function EventsPage() {
         <h1 className="text-2xl font-display font-bold text-text mb-6">Schedule</h1>
         <Card className="max-w-md mx-auto mt-8">
           <div className="py-12 text-center">
-            <p className="text-gray-600 mb-4">Join or create a team to see events.</p>
+            <p className="text-gray-700 dark:text-gray-300 mb-4">Join or create a team to see events.</p>
             <Link to="/onboarding">
               <Button>Get Started</Button>
             </Link>
@@ -141,7 +141,7 @@ export function EventsPage() {
           })}
 
           {filteredEvents?.length === 0 && (
-            <div className="text-center py-12 text-gray-500">
+            <div className="text-center py-12 text-gray-600 dark:text-gray-400">
               <p>No events {filter === 'upcoming' ? 'scheduled' : filter === 'past' ? 'in the past' : 'found'}</p>
               <Button
                 variant="outline"
@@ -195,11 +195,11 @@ function EventCard({ event, dateInfo, typeVariant }: EventCardProps) {
           <div className="flex-1 min-w-0">
             <div className="flex items-center gap-2 mb-1">
               <Badge variant={typeVariant}>{event.type}</Badge>
-              <span className="text-sm text-gray-500">{dateInfo.time}</span>
+              <span className="text-sm text-gray-600 dark:text-gray-400">{dateInfo.time}</span>
             </div>
             <h3 className="font-medium text-text mb-1">{event.title}</h3>
             {event.location && (
-              <p className="text-sm text-gray-500">{event.location}</p>
+              <p className="text-sm text-gray-600 dark:text-gray-400">{event.location}</p>
             )}
           </div>
           {counts && (

@@ -60,7 +60,7 @@ export function ResetPasswordPage() {
       <div className="min-h-screen flex items-center justify-center bg-background px-4">
         <div className="w-full max-w-md bg-white rounded-2xl shadow-lg p-8 text-center space-y-4">
           <h1 className="text-2xl font-display font-bold text-text">Reset your password</h1>
-          <p className="text-gray-600">
+          <p className="text-gray-700 dark:text-gray-300">
             This reset link is missing or has expired. Request a new one from the sign-in page.
           </p>
           <Link to="/login" className="text-primary hover:underline">
@@ -75,7 +75,7 @@ export function ResetPasswordPage() {
     <div className="min-h-screen flex items-center justify-center bg-background px-4 py-12">
       <div className="w-full max-w-md bg-white rounded-2xl shadow-lg p-8">
         <h1 className="text-2xl font-display font-bold text-text mb-2">Choose a new password</h1>
-        <p className="text-gray-600 mb-6">Set a new password for your Squad account.</p>
+        <p className="text-gray-700 dark:text-gray-300 mb-6">Set a new password for your Squad account.</p>
 
         {error && (
           <div className="mb-4 bg-red-50 border border-red-200 text-red-700 px-4 py-3 rounded-lg text-sm">

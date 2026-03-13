@@ -122,15 +122,15 @@ export function RsvpSection({ eventId, rsvpDeadline }: RsvpSectionProps) {
         <div className="flex items-center gap-4 text-sm">
           <div className="flex items-center gap-1">
             <span className="w-3 h-3 rounded-full bg-green-500"></span>
-            <span className="text-gray-600">{counts.attending} attending</span>
+            <span className="text-gray-700 dark:text-gray-300">{counts.attending} attending</span>
           </div>
           <div className="flex items-center gap-1">
             <span className="w-3 h-3 rounded-full bg-yellow-500"></span>
-            <span className="text-gray-600">{counts.maybe} maybe</span>
+            <span className="text-gray-700 dark:text-gray-300">{counts.maybe} maybe</span>
           </div>
           <div className="flex items-center gap-1">
             <span className="w-3 h-3 rounded-full bg-red-500"></span>
-            <span className="text-gray-600">{counts.not_attending} not attending</span>
+            <span className="text-gray-700 dark:text-gray-300">{counts.not_attending} not attending</span>
           </div>
         </div>
       )}
@@ -143,7 +143,7 @@ export function RsvpSection({ eventId, rsvpDeadline }: RsvpSectionProps) {
       )}
 
       {linkedPlayers.length === 0 ? (
-        <div className="rounded-lg border border-gray-200 bg-gray-50 px-3 py-4 text-sm text-gray-600">
+        <div className="rounded-lg border border-gray-200 bg-gray-50 px-3 py-4 text-sm text-gray-700 dark:text-gray-300">
           Link your child on the roster page to submit an RSVP.
         </div>
       ) : (
@@ -202,7 +202,7 @@ export function RsvpSection({ eventId, rsvpDeadline }: RsvpSectionProps) {
                     </div>
 
                     <div>
-                      <label className="mb-1 block text-xs font-medium text-gray-600">
+                      <label className="mb-1 block text-xs font-medium text-gray-700 dark:text-gray-300">
                         Note for coach (optional)
                       </label>
                       <textarea
@@ -219,7 +219,7 @@ export function RsvpSection({ eventId, rsvpDeadline }: RsvpSectionProps) {
                         placeholder="Late arrival, absence reason, pickup note..."
                       />
                       <div className="mt-2 flex items-center justify-between">
-                        <span className="text-xs text-gray-400">
+                        <span className="text-xs text-gray-500 dark:text-gray-400">
                           {(noteDrafts[player.id] || '').length}/200
                         </span>
                         <Button
@@ -273,7 +273,7 @@ export function RsvpList({ eventId }: RsvpListProps) {
 
   if (!rsvps || rsvps.length === 0) {
     return (
-      <div className="text-center py-8 text-gray-500">
+      <div className="text-center py-8 text-gray-600 dark:text-gray-400">
         No RSVPs yet
       </div>
     );
@@ -305,7 +305,7 @@ export function RsvpList({ eventId }: RsvpListProps) {
                   <div className="flex-1">
                     <p className="font-medium text-text">{getDisplayName(rsvp)}</p>
                     {secondaryLabel && (
-                      <p className="text-xs text-gray-500">{secondaryLabel}</p>
+                      <p className="text-xs text-gray-600 dark:text-gray-400">{secondaryLabel}</p>
                     )}
                     {rsvp.notes && (
                       <p className="text-xs text-gray-500 italic">{rsvp.notes}</p>
@@ -336,7 +336,7 @@ export function RsvpList({ eventId }: RsvpListProps) {
                   <div className="flex-1">
                     <p className="font-medium text-text">{getDisplayName(rsvp)}</p>
                     {secondaryLabel && (
-                      <p className="text-xs text-gray-500">{secondaryLabel}</p>
+                      <p className="text-xs text-gray-600 dark:text-gray-400">{secondaryLabel}</p>
                     )}
                     {rsvp.notes && (
                       <p className="text-xs text-gray-500 italic">{rsvp.notes}</p>
@@ -367,7 +367,7 @@ export function RsvpList({ eventId }: RsvpListProps) {
                   <div className="flex-1">
                     <p className="font-medium text-text">{getDisplayName(rsvp)}</p>
                     {secondaryLabel && (
-                      <p className="text-xs text-gray-500">{secondaryLabel}</p>
+                      <p className="text-xs text-gray-600 dark:text-gray-400">{secondaryLabel}</p>
                     )}
                     {rsvp.notes && (
                       <p className="text-xs text-gray-500 italic">{rsvp.notes}</p>

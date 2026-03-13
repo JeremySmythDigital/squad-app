@@ -80,7 +80,7 @@ export function SignupForm() {
             </svg>
           </div>
           <h1 className="text-4xl font-display font-bold text-text tracking-tight">Squad</h1>
-          <p className="mt-2 text-sm text-gray-600">Create your account</p>
+          <p className="mt-2 text-sm text-gray-700 dark:text-gray-300">Create your account</p>
         </div>
 
         {/* Signup form */}
@@ -131,7 +131,7 @@ export function SignupForm() {
           </FormProvider>
 
           <div className="mt-6 text-center">
-            <p className="text-sm text-gray-600">
+            <p className="text-sm text-gray-700 dark:text-gray-300">
               Already have an account?{' '}
               <Link
                 to="/login"

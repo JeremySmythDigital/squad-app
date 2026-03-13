@@ -40,7 +40,7 @@ export function ParentChildSelectionStep({ teamId, onComplete }: ParentChildSele
   if (isLoading) {
     return (
       <Card>
-        <div className="p-6 text-center text-gray-500">Loading roster...</div>
+        <div className="p-6 text-center text-gray-600 dark:text-gray-400">Loading roster...</div>
       </Card>
     );
   }
@@ -50,10 +50,10 @@ export function ParentChildSelectionStep({ teamId, onComplete }: ParentChildSele
       <div className="space-y-4 p-6">
         <div>
           <h2 className="text-lg font-bold text-text mb-1">Which players are yours?</h2>
-          <p className="text-sm text-gray-600">Link your children now so RSVP and reminders work correctly.</p>
+          <p className="text-sm text-gray-700 dark:text-gray-300">Link your children now so RSVP and reminders work correctly.</p>
         </div>
         {players.length === 0 ? (
-          <div className="rounded-lg bg-gray-50 p-4 text-sm text-gray-600">
+          <div className="rounded-lg bg-gray-50 p-4 text-sm text-gray-700 dark:text-gray-300">
             Your coach has not added players yet. You can finish now and link players later from the roster.
           </div>
         ) : (

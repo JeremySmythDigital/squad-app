@@ -71,7 +71,7 @@ export function EventDetailPage() {
       <div className="min-h-screen bg-background p-6">
         <div className="max-w-3xl mx-auto">
           <div className="bg-white rounded-2xl shadow p-8 text-center">
-            <p className="text-gray-600 mb-4">Event not found</p>
+            <p className="text-gray-700 dark:text-gray-300 mb-4">Event not found</p>
             <Link to="/events">
               <Button>Back to Events</Button>
             </Link>
@@ -115,7 +115,7 @@ export function EventDetailPage() {
               </Badge>
               <h1 className="text-2xl font-display font-bold text-text">{event.title}</h1>
               {event.opponent && (
-                <p className="text-sm text-gray-500">Opponent: {event.opponent}</p>
+                <p className="text-sm text-gray-600 dark:text-gray-400">Opponent: {event.opponent}</p>
               )}
             </div>
             {isCoach && (
@@ -136,14 +136,14 @@ export function EventDetailPage() {
           </div>
 
           {/* Date & Time */}
-          <div className="flex items-center gap-2 text-gray-600 mb-4">
+          <div className="flex items-center gap-2 text-gray-700 dark:text-gray-300 mb-4">
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
             </svg>
             <span>{formatDate(event.start_time)}</span>
           </div>
 
-          <div className="flex items-center gap-2 text-gray-600 mb-4">
+          <div className="flex items-center gap-2 text-gray-700 dark:text-gray-300 mb-4">
             <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
             </svg>
@@ -155,7 +155,7 @@ export function EventDetailPage() {
 
           {/* Location */}
           {event.location && (
-            <div className="flex items-start gap-2 text-gray-600 mb-4">
+            <div className="flex items-start gap-2 text-gray-700 dark:text-gray-300 mb-4">
               <svg className="w-5 h-5 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
@@ -178,7 +178,7 @@ export function EventDetailPage() {
 
           {/* RSVP Deadline */}
           {event.rsvp_deadline && (
-            <div className="flex items-center gap-2 text-gray-600">
+            <div className="flex items-center gap-2 text-gray-700 dark:text-gray-300">
               <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z" />
               </svg>
@@ -230,7 +230,7 @@ export function EventDetailPage() {
               </Link>
             </div>
             {practicePlan.description && (
-              <p className="text-sm text-gray-600 mb-4">{practicePlan.description}</p>
+              <p className="text-sm text-gray-700 dark:text-gray-300 mb-4">{practicePlan.description}</p>
             )}
             <div className="space-y-3">
               {practicePlan.drills.map((drill, index) => (
@@ -246,7 +246,7 @@ export function EventDetailPage() {
                       )}
                     </div>
                     {drill.description && (
-                      <p className="text-sm text-gray-500">{drill.description}</p>
+                      <p className="text-sm text-gray-600 dark:text-gray-400">{drill.description}</p>
                     )}
                   </div>
                 </div>
@@ -282,7 +282,7 @@ export function EventDetailPage() {
         <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4">
           <div className="bg-white rounded-2xl shadow-xl w-full max-w-sm p-6">
             <h3 className="text-lg font-bold text-text mb-2">Delete Event?</h3>
-            <p className="text-gray-600 mb-6">
+            <p className="text-gray-700 dark:text-gray-300 mb-6">
               This will permanently delete this event and all associated RSVPs.
             </p>
             <div className="flex gap-3">

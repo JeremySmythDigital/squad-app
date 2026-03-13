@@ -198,7 +198,7 @@ export function RosterPage() {
           <Card>
             <div className="p-8 text-center">
               <h3 className="text-lg font-medium text-text mb-2">No players yet</h3>
-              <p className="text-gray-500 mb-4">
+              <p className="text-gray-600 dark:text-gray-400 mb-4">
                 {isCoach
                   ? 'Add your first player to start building the team roster.'
                   : 'The coach has not added players yet.'}
@@ -229,7 +229,7 @@ export function RosterPage() {
                         </Badge>
                       )}
                     </div>
-                    <p className="text-xs text-gray-500">
+                    <p className="text-xs text-gray-600 dark:text-gray-400">
                       {player.parents.length > 0
                         ? `Parent${player.parents.length > 1 ? 's' : ''}: ${player.parents.map((parent) => parent.full_name).join(', ')}`
                         : 'No parent linked yet'}
@@ -291,19 +291,19 @@ export function RosterPage() {
           <div className="px-4 pb-4 grid grid-cols-3 gap-4">
             <div className="text-center">
               <div className="text-2xl font-display font-bold text-primary">{players.length}</div>
-              <div className="text-xs text-gray-500">Players</div>
+              <div className="text-xs text-gray-600 dark:text-gray-400">Players</div>
             </div>
             <div className="text-center">
               <div className="text-2xl font-display font-bold text-primary">
                 {players.filter((player) => player.jersey_number).length}
               </div>
-              <div className="text-xs text-gray-500">With Jersey</div>
+              <div className="text-xs text-gray-600 dark:text-gray-400">With Jersey</div>
             </div>
             <div className="text-center">
               <div className="text-2xl font-display font-bold text-primary">
                 {players.filter((player) => player.parents.length > 0).length}
               </div>
-              <div className="text-xs text-gray-500">Linked Parents</div>
+              <div className="text-xs text-gray-600 dark:text-gray-400">Linked Parents</div>
             </div>
           </div>
         </Card>
@@ -398,7 +398,7 @@ export function RosterPage() {
             <Card className="w-full max-w-sm">
               <div className="p-6">
                 <h3 className="text-lg font-bold text-text mb-2">Delete Player?</h3>
-                <p className="text-gray-600 mb-6">
+                <p className="text-gray-700 dark:text-gray-300 mb-6">
                   Remove {deleteConfirm.name} from the roster. This cannot be undone.
                 </p>
                 <div className="flex gap-3">
@@ -423,7 +423,7 @@ export function RosterPage() {
             <Card className="w-full max-w-sm">
               <div className="p-6">
                 <h3 className="text-lg font-bold text-text mb-2">Link Child</h3>
-                <p className="text-gray-600 mb-4">
+                <p className="text-gray-700 dark:text-gray-300 mb-4">
                   Link {linkTarget.name} to your account so you can manage RSVPs for them.
                 </p>
                 <label className="block text-sm font-medium text-gray-700 mb-1">Your relationship</label>

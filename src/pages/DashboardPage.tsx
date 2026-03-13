@@ -59,7 +59,7 @@ export function DashboardPage() {
               </svg>
             </div>
             <h2 className="text-xl font-bold text-text mb-2">Welcome to Squad</h2>
-            <p className="text-gray-600 mb-6">Get your team organized in minutes.</p>
+            <p className="text-gray-700 dark:text-gray-300 mb-6">Get your team organized in minutes.</p>
             <Link to="/onboarding">
               <Button className="w-full">Get Started</Button>
             </Link>
@@ -104,7 +104,7 @@ export function DashboardPage() {
         ) : (
           <Card className="mb-6">
             <div className="p-6 text-center">
-              <p className="text-gray-500 mb-4">No upcoming events</p>
+              <p className="text-gray-600 dark:text-gray-400 mb-4">No upcoming events</p>
               {isCoach && (
                 <Link to="/events">
                   <Button size="sm">Create Event</Button>
@@ -155,7 +155,7 @@ export function DashboardPage() {
                       {!ann.is_read && <span className="w-2 h-2 bg-primary rounded-full" />}
                       <p className="text-sm font-medium text-text truncate">{ann.title}</p>
                     </div>
-                    <p className="text-xs text-gray-500">
+                    <p className="text-xs text-gray-600 dark:text-gray-400">
                       {ann.profiles?.full_name || 'Coach'} • {formatTimeAgo(ann.created_at)}
                     </p>
                   </div>
@@ -170,26 +170,26 @@ export function DashboardPage() {
           <Link to="/events">
             <Card className="p-4 text-center hover:bg-gray-50">
               <h3 className="text-primary font-medium mb-1">Schedule</h3>
-              <p className="text-xs text-gray-500">View all events</p>
+              <p className="text-xs text-gray-600 dark:text-gray-400">View all events</p>
             </Card>
           </Link>
           <Link to="/roster">
             <Card className="p-4 text-center hover:bg-gray-50">
               <h3 className="text-primary font-medium mb-1">Roster</h3>
-              <p className="text-xs text-gray-500">Manage players</p>
+              <p className="text-xs text-gray-600 dark:text-gray-400">Manage players</p>
             </Card>
           </Link>
           <Link to="/announcements">
             <Card className="p-4 text-center hover:bg-gray-50">
               <h3 className="text-primary font-medium mb-1">News</h3>
-              <p className="text-xs text-gray-500">Read updates</p>
+              <p className="text-xs text-gray-600 dark:text-gray-400">Read updates</p>
             </Card>
           </Link>
           {canManagePracticePlans && (
             <Link to="/practice-plans">
               <Card className="p-4 text-center hover:bg-gray-50">
                 <h3 className="text-primary font-medium mb-1">Plans</h3>
-                <p className="text-xs text-gray-500">Practice templates</p>
+                <p className="text-xs text-gray-600 dark:text-gray-400">Practice templates</p>
               </Card>
             </Link>
           )}
@@ -233,7 +233,7 @@ function NextEventCard({ event, rsvpCounts }: { event: Event; rsvpCounts: RsvpCo
             </p>
             {rsvpCounts && (
               <div className="flex gap-2 text-sm">
-                <span className="text-gray-500">
+                <span className="text-gray-600 dark:text-gray-400">
                   {rsvpCounts.attending} of {rsvpCounts.total} RSVP'd
                 </span>
                 <Link to={`/events/${event.id}`} className="text-primary hover:underline font-medium">

@@ -18,7 +18,7 @@ export function AuthPage() {
           </svg>
         </div>
         <h1 className="text-5xl font-display font-bold text-text tracking-tight mb-4">Squad</h1>
-        <p className="text-lg text-gray-600 mb-8">Your team, organized. For recreational youth sports teams.</p>
+        <p className="text-lg text-gray-700 dark:text-gray-300 mb-8">Your team, organized. For recreational youth sports teams.</p>
 
         <div className="space-y-4">
           <Link
@@ -35,7 +35,7 @@ export function AuthPage() {
           </Link>
         </div>
 
-        <div className="mt-12 text-sm text-gray-500">
+        <div className="mt-12 text-sm text-gray-600 dark:text-gray-400">
           <p className="mb-2">Join as a</p>
           <div className="flex justify-center gap-4">
             <span className="px-3 py-1 bg-white rounded-full border border-gray-200">Coach</span>

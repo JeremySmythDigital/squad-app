@@ -63,7 +63,7 @@ export function AnnouncementsPage() {
       <div className="min-h-screen bg-background p-6">
         <h1 className="text-2xl font-display font-bold text-text mb-6">Announcements</h1>
         <div className="bg-white rounded-2xl shadow p-8 text-center">
-          <p className="text-gray-600">Join or create a team to see announcements.</p>
+          <p className="text-gray-700 dark:text-gray-300">Join or create a team to see announcements.</p>
         </div>
       </div>
     );
@@ -99,7 +99,7 @@ export function AnnouncementsPage() {
               </svg>
             </div>
             <h3 className="text-lg font-medium text-text mb-2">No announcements yet</h3>
-            <p className="text-gray-500 mb-4">
+            <p className="text-gray-600 dark:text-gray-400 mb-4">
               {isCoach ? 'Share updates with your team!' : 'Check back later for team updates.'}
             </p>
             {isCoach && (
@@ -140,7 +140,7 @@ export function AnnouncementsPage() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                     </svg>
                   </div>
-                  <div className="flex items-center gap-2 text-sm text-gray-500">
+                  <div className="flex items-center gap-2 text-sm text-gray-600 dark:text-gray-400">
                     <span>{announcement.profiles?.full_name || 'Unknown'}</span>
                     <span>•</span>
                     <span>{formatDate(announcement.created_at)}</span>

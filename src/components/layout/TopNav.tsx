@@ -29,7 +29,7 @@ export function TopNav() {
             <>
               <p className="truncate text-sm font-semibold text-text">{currentTeam?.name || 'Squad'}</p>
               {currentTeam?.season && (
-                <p className="truncate text-xs text-gray-500">{currentTeam.season}</p>
+                <p className="truncate text-xs text-gray-600 dark:text-gray-400">{currentTeam.season}</p>
               )}
             </>
           )}

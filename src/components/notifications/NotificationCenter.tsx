@@ -14,13 +14,13 @@ export function NotificationCenter() {
   const markAllRead = useMarkAllNotificationsRead();
 
   if (isLoading) {
-    return <div className="text-center text-gray-500">Loading notifications...</div>;
+    return <div className="text-center text-gray-600 dark:text-gray-400">Loading notifications...</div>;
   }
 
   return (
     <div className="space-y-4">
       <div className="flex items-center justify-between">
-        <p className="text-sm text-gray-500">
+        <p className="text-sm text-gray-600 dark:text-gray-400">
           {notifications.filter((item) => !item.read_at).length} unread
         </p>
         {user && notifications.some((item) => !item.read_at) && (
@@ -37,7 +37,7 @@ export function NotificationCenter() {
 
       {notifications.length === 0 ? (
         <Card>
-          <div className="p-8 text-center text-gray-500">
+          <div className="p-8 text-center text-gray-600 dark:text-gray-400">
             No notifications yet.
           </div>
         </Card>
@@ -48,13 +48,13 @@ export function NotificationCenter() {
               <div className="mb-2 flex items-start justify-between gap-3">
                 <div>
                   <p className="font-medium text-text">{notification.title}</p>
-                  <p className="text-sm text-gray-600">{notification.body}</p>
+                  <p className="text-sm text-gray-700 dark:text-gray-300">{notification.body}</p>
                 </div>
                 {!notification.read_at && (
                   <span className="mt-1 h-2.5 w-2.5 rounded-full bg-primary" />
                 )}
               </div>
-              <div className="flex items-center justify-between gap-3 text-xs text-gray-500">
+              <div className="flex items-center justify-between gap-3 text-xs text-gray-600 dark:text-gray-400">
                 <span>
                   {new Date(notification.created_at).toLocaleString('en-US', {
                     month: 'short',

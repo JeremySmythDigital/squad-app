@@ -130,7 +130,7 @@ export function AnnouncementFormModal({ isOpen, onClose, announcement, onSuccess
                 />
                 <label htmlFor="priority" className="text-sm text-gray-700">
                   <span className="font-medium">Pin this announcement</span>
-                  <span className="block text-gray-500">Important announcements appear at the top</span>
+                  <span className="block text-gray-600 dark:text-gray-400">Important announcements appear at the top</span>
                 </label>
               </div>
 

@@ -50,7 +50,7 @@ export function AuthCallbackPage() {
     return (
       <div className="min-h-screen flex flex-col items-center justify-center px-4 bg-background">
         <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-primary mb-4"></div>
-        <p className="text-gray-600">Verifying your email...</p>
+        <p className="text-gray-700 dark:text-gray-300">Verifying your email...</p>
       </div>
     );
   }
@@ -80,7 +80,7 @@ export function AuthCallbackPage() {
               Verification failed
             </h1>
 
-            <p className="text-gray-600 mb-6">
+            <p className="text-gray-700 dark:text-gray-300 mb-6">
               {errorMessage || 'The verification link may have expired.'}
             </p>
 
@@ -120,7 +120,7 @@ export function AuthCallbackPage() {
             Email verified!
           </h1>
 
-          <p className="text-gray-600 mb-6">
+          <p className="text-gray-700 dark:text-gray-300 mb-6">
             Your email has been successfully verified. Redirecting...
           </p>
 

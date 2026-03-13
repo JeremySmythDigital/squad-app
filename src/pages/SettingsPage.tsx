@@ -68,11 +68,11 @@ export function SettingsPage() {
           <div className="space-y-4 p-4">
             <div className="grid gap-4 sm:grid-cols-2">
               <div>
-                <p className="text-sm text-gray-500">Team name</p>
+                <p className="text-sm text-gray-600 dark:text-gray-400">Team name</p>
                 <p className="font-medium text-text">{currentTeam.name}</p>
               </div>
               <div>
-                <p className="text-sm text-gray-500">Invite code</p>
+                <p className="text-sm text-gray-600 dark:text-gray-400">Invite code</p>
                 <p className="font-mono font-medium text-text">{currentTeam.invite_code || '------'}</p>
               </div>
             </div>
@@ -93,7 +93,7 @@ export function SettingsPage() {
             <div className="flex items-center justify-between rounded-lg border border-gray-200 p-4">
               <div>
                 <p className="font-medium text-text">Push notifications</p>
-                <p className="text-sm text-gray-500">Enable browser push for reminders and team updates.</p>
+                <p className="text-sm text-gray-600 dark:text-gray-400">Enable browser push for reminders and team updates.</p>
               </div>
               <Button size="sm" onClick={handleEnablePush} isLoading={savePushSubscription.isPending}>
                 Enable Push
@@ -112,7 +112,7 @@ export function SettingsPage() {
               <div key={field} className="flex items-center justify-between rounded-lg border border-gray-200 p-4">
                 <div>
                   <p className="font-medium text-text">{label}</p>
-                  <p className="text-sm text-gray-500">{description}</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">{description}</p>
                 </div>
                 <button
                   type="button"
@@ -130,7 +130,7 @@ export function SettingsPage() {
               </div>
             ))}
 
-            <div className="rounded-lg bg-gray-50 p-4 text-sm text-gray-600">
+            <div className="rounded-lg bg-gray-50 p-4 text-sm text-gray-700 dark:text-gray-300">
               You currently have {unreadCount} unread notification{unreadCount === 1 ? '' : 's'}.
               <Link to="/notifications" className="ml-2 text-primary hover:underline">
                 Open notification center

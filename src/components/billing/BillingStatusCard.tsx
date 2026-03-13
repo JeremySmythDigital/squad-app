@@ -21,7 +21,7 @@ export function BillingStatusCard() {
         <div className="mb-3 flex items-center justify-between">
           <div>
             <p className="font-medium text-text">Billing</p>
-            <p className="text-sm text-gray-500">
+            <p className="text-sm text-gray-600 dark:text-gray-400">
               {status === 'trialing' && trialEndsAt
                 ? `Playtest mode active${trialEndsAt ? ` until ${trialEndsAt}` : ''}`
                 : 'Billing is off during playtesting'}

@@ -60,7 +60,7 @@ export function VerifyEmailPage() {
             Check your email
           </h1>
 
-          <p className="text-gray-600 mb-2">
+          <p className="text-gray-700 dark:text-gray-300 mb-2">
             We've sent a verification link to:
           </p>
 
@@ -68,7 +68,7 @@ export function VerifyEmailPage() {
             {email || 'your email address'}
           </p>
 
-          <p className="text-sm text-gray-500 mb-6">
+          <p className="text-sm text-gray-600 dark:text-gray-400 mb-6">
             Click the link in the email to verify your account and get started.
           </p>
 
@@ -104,7 +104,7 @@ export function VerifyEmailPage() {
             </Button>
           </div>
 
-          <p className="mt-6 text-xs text-gray-500">
+          <p className="mt-6 text-xs text-gray-600 dark:text-gray-400">
             Didn't receive the email? Check your spam folder or{' '}
             <button
               onClick={handleResend}

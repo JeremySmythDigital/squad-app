@@ -28,7 +28,7 @@ export function CalendarSubscriptionCard() {
       <div className="p-4 space-y-4">
         <div>
           <p className="font-medium text-text">Live calendar subscription</p>
-          <p className="text-sm text-gray-500">
+          <p className="text-sm text-gray-600 dark:text-gray-400">
             Subscribe once to keep future event updates synced in your calendar app.
           </p>
         </div>
@@ -49,7 +49,7 @@ export function CalendarSubscriptionCard() {
             Open in Calendar
           </a>
         </div>
-        <div className="rounded-lg bg-gray-50 p-3 text-sm text-gray-600">
+        <div className="rounded-lg bg-gray-50 p-3 text-sm text-gray-700 dark:text-gray-300">
           Google Calendar: add by URL. Apple Calendar and Outlook: open the `webcal://` link directly.
         </div>
       </div>

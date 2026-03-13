@@ -25,7 +25,7 @@ export function CoachFirstPlayersStep({ teamId, onComplete }: CoachFirstPlayersS
       <div className="space-y-4 p-6">
         <div>
           <h2 className="text-lg font-bold text-text mb-1">Add your first players</h2>
-          <p className="text-sm text-gray-600">Add a few players now so parents can link to their children.</p>
+          <p className="text-sm text-gray-700 dark:text-gray-300">Add a few players now so parents can link to their children.</p>
         </div>
         {names.map((name, index) => (
           <input

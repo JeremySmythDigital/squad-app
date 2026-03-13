@@ -32,7 +32,7 @@ export function TeamSwitcher() {
         </div>
         <div className="text-left">
           <span className="font-medium text-text">{currentTeam?.name}</span>
-          <div className="flex items-center gap-1 text-xs text-gray-500">
+          <div className="flex items-center gap-1 text-xs text-gray-600 dark:text-gray-400">
             <span>{teams.length} teams</span>
             <svg
               className={`w-3 h-3 transition-transform ${isOpen ? 'rotate-180' : ''}`}
@@ -74,7 +74,7 @@ export function TeamSwitcher() {
                 </div>
                 <div className="text-left flex-1 min-w-0">
                   <p className="font-medium text-text truncate">{team.name}</p>
-                  <p className="text-xs text-gray-500">
+                  <p className="text-xs text-gray-600 dark:text-gray-400">
                     {team.role === 'coach' ? 'Coach' : team.role === 'assistant' ? 'Assistant' : 'Parent'}
                     {team.sport && ` · ${team.sport}`}
                   </p>

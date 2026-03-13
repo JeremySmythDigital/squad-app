@@ -101,7 +101,7 @@ export function OnboardingPage() {
       <div className="max-w-md mx-auto w-full flex-1 flex flex-col justify-center">
         <div className="mb-8">
           <h1 className="text-3xl font-display font-bold text-text mb-2">Welcome to Squad</h1>
-          <p className="text-gray-600">Let&apos;s get your team set up.</p>
+          <p className="text-gray-700 dark:text-gray-300">Let&apos;s get your team set up.</p>
         </div>
 
         <div className="flex items-center gap-2 mb-8">
@@ -126,7 +126,7 @@ export function OnboardingPage() {
             <div className="p-6 space-y-6">
               <div>
                 <h2 className="text-lg font-bold text-text mb-1">Create or join a team</h2>
-                <p className="text-sm text-gray-600">Start fresh or use an invite code from your coach.</p>
+                <p className="text-sm text-gray-700 dark:text-gray-300">Start fresh or use an invite code from your coach.</p>
               </div>
 
               <div className="space-y-3">
@@ -138,7 +138,7 @@ export function OnboardingPage() {
                   className="w-full rounded-lg border p-4 text-left transition-colors hover:border-primary"
                 >
                   <p className="font-medium text-text">Create a new team</p>
-                  <p className="text-sm text-gray-500">You&apos;ll get an invite code and add your first players next.</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">You&apos;ll get an invite code and add your first players next.</p>
                 </button>
 
                 <button
@@ -149,7 +149,7 @@ export function OnboardingPage() {
                   className="w-full rounded-lg border p-4 text-left transition-colors hover:border-primary"
                 >
                   <p className="font-medium text-text">Join an existing team</p>
-                  <p className="text-sm text-gray-500">Use your coach&apos;s invite code, then link your child.</p>
+                  <p className="text-sm text-gray-600 dark:text-gray-400">Use your coach&apos;s invite code, then link your child.</p>
                 </button>
               </div>
             </div>
@@ -161,7 +161,7 @@ export function OnboardingPage() {
             <div className="p-6 space-y-6">
               <div>
                 <h2 className="text-lg font-bold text-text mb-1">Team details</h2>
-                <p className="text-sm text-gray-600">Name your team and season.</p>
+                <p className="text-sm text-gray-700 dark:text-gray-300">Name your team and season.</p>
               </div>
 
               <div className="space-y-4">
@@ -213,7 +213,7 @@ export function OnboardingPage() {
             <div className="p-6 space-y-6">
               <div>
                 <h2 className="text-lg font-bold text-text mb-1">Join a team</h2>
-                <p className="text-sm text-gray-600">Enter the invite code from your coach.</p>
+                <p className="text-sm text-gray-700 dark:text-gray-300">Enter the invite code from your coach.</p>
               </div>
 
               <input
@@ -247,20 +247,20 @@ export function OnboardingPage() {
             <div className="p-6 space-y-6">
               <div>
                 <h2 className="text-lg font-bold text-text mb-1">Create your team</h2>
-                <p className="text-sm text-gray-600">You&apos;ll add players immediately after this step.</p>
+                <p className="text-sm text-gray-700 dark:text-gray-300">You&apos;ll add players immediately after this step.</p>
               </div>
 
               <div className="rounded-lg border border-gray-200 bg-gray-50 p-4 text-sm">
                 <div className="flex justify-between">
-                  <span className="text-gray-600">Team</span>
+                  <span className="text-gray-700 dark:text-gray-300">Team</span>
                   <span className="font-medium text-text">{teamName}</span>
                 </div>
                 <div className="mt-2 flex justify-between">
-                  <span className="text-gray-600">Sport</span>
+                  <span className="text-gray-700 dark:text-gray-300">Sport</span>
                   <span className="font-medium text-text">{sport}</span>
                 </div>
                 <div className="mt-2 flex justify-between">
-                  <span className="text-gray-600">Season</span>
+                  <span className="text-gray-700 dark:text-gray-300">Season</span>
                   <span className="font-medium text-text">
                     {seasons.find((item) => item.value === season)?.label}
                   </span>
@@ -294,7 +294,7 @@ export function OnboardingPage() {
               <div className="space-y-4 p-6">
                 <div>
                   <h2 className="text-lg font-bold text-text mb-1">Invite your team</h2>
-                  <p className="text-sm text-gray-600">Share this invite code with parents to help them join.</p>
+                  <p className="text-sm text-gray-700 dark:text-gray-300">Share this invite code with parents to help them join.</p>
                 </div>
                 <div className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-3 text-center font-mono text-2xl tracking-[0.25em] text-text">
                   {createdTeam.invite_code || '------'}

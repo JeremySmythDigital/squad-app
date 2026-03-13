@@ -306,7 +306,7 @@ export function PracticePlanFormModal({ isOpen, onClose, plan, onSuccess }: Prac
             <div className="mb-4">
               <div className="flex items-center justify-between mb-2">
                 <h3 className="font-medium text-text">Drills</h3>
-                <span className="text-sm text-gray-500">
+                <span className="text-sm text-gray-600 dark:text-gray-400">
                   Total: {Math.floor(totalDuration / 60)}h {totalDuration % 60}m
                 </span>
               </div>
@@ -347,7 +347,7 @@ export function PracticePlanFormModal({ isOpen, onClose, plan, onSuccess }: Prac
                         />
                         <div className="grid grid-cols-2 gap-3">
                           <div>
-                            <label className="block text-xs text-gray-500 mb-1">Duration (min)</label>
+                            <label className="block text-xs text-gray-600 dark:text-gray-400 mb-1">Duration (min)</label>
                             <input
                               type="number"
                               min="1"
@@ -358,7 +358,7 @@ export function PracticePlanFormModal({ isOpen, onClose, plan, onSuccess }: Prac
                             />
                           </div>
                           <div>
-                            <label className="block text-xs text-gray-500 mb-1">Equipment (comma separated)</label>
+                            <label className="block text-xs text-gray-600 dark:text-gray-400 mb-1">Equipment (comma separated)</label>
                             <input
                               type="text"
                               value={drill.equipment}

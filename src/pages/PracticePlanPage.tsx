@@ -67,7 +67,7 @@ export function PracticePlanPage() {
       <div className="min-h-screen bg-background p-6">
         <h1 className="text-2xl font-display font-bold text-text mb-6">Practice Plans</h1>
         <div className="bg-white rounded-2xl shadow p-8 text-center">
-          <p className="text-gray-600">Join or create a team to see practice plans.</p>
+          <p className="text-gray-700 dark:text-gray-300">Join or create a team to see practice plans.</p>
         </div>
       </div>
     );
@@ -83,7 +83,7 @@ export function PracticePlanPage() {
           </div>
           <div className="bg-white rounded-2xl shadow p-8 text-center">
             <h2 className="text-lg font-medium text-text mb-2">Coach access only</h2>
-            <p className="text-gray-600">
+            <p className="text-gray-700 dark:text-gray-300">
               Practice plans are available to coaches and assistant coaches.
             </p>
           </div>
@@ -115,7 +115,7 @@ export function PracticePlanPage() {
               </svg>
             </div>
             <h3 className="text-lg font-medium text-text mb-2">No practice plans yet</h3>
-            <p className="text-gray-500 mb-4">
+            <p className="text-gray-600 dark:text-gray-400 mb-4">
               Create practice plans to share with your team.
             </p>
             {canManagePracticePlans && (
@@ -133,7 +133,7 @@ export function PracticePlanPage() {
                   <div className="flex items-start justify-between">
                     <div className="flex-1">
                       <h3 className="font-medium text-text mb-1">{plan.title}</h3>
-                    <div className="flex items-center gap-3 text-sm text-gray-500">
+                    <div className="flex items-center gap-3 text-sm text-gray-600 dark:text-gray-400">
                       {plan.events && (
                         <span className="flex items-center gap-1">
                           <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -218,7 +218,7 @@ export function PracticePlanPage() {
                               )}
                             </div>
                             {drill.description && (
-                              <p className="text-sm text-gray-500 mb-1">{drill.description}</p>
+                              <p className="text-sm text-gray-600 dark:text-gray-400 mb-1">{drill.description}</p>
                             )}
                             {drill.equipment && drill.equipment.length > 0 && (
                               <div className="flex flex-wrap gap-1">
@@ -239,7 +239,7 @@ export function PracticePlanPage() {
                 {/* Delete confirmation */}
                 {deleteConfirm === plan.id && (
                   <div className="border-t border-gray-100 p-4 bg-red-50">
-                    <p className="text-sm text-gray-600 mb-3">
+                    <p className="text-sm text-gray-700 dark:text-gray-300 mb-3">
                       Are you sure you want to delete this practice plan?
                     </p>
                     <div className="flex gap-2">
@@ -272,7 +272,7 @@ export function PracticePlanPage() {
             <div className="p-4 flex items-center justify-between">
               <div>
                 <h3 className="font-medium text-text">Sync with Calendar</h3>
-                <p className="text-sm text-gray-500">Export practices to your calendar</p>
+                <p className="text-sm text-gray-600 dark:text-gray-400">Export practices to your calendar</p>
               </div>
               <Button variant="outline" size="sm">
                 Export .ical

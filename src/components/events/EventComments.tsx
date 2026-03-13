@@ -60,7 +60,7 @@ export function EventComments({ eventId, canModerate }: EventCommentsProps) {
           placeholder="Add a comment for this event..."
         />
         <div className="flex items-center justify-between">
-          <span className="text-xs text-gray-400">{draft.length}/500</span>
+          <span className="text-xs text-gray-500 dark:text-gray-400">{draft.length}/500</span>
           <Button type="submit" size="sm" isLoading={createComment.isPending} disabled={!draft.trim()}>
             Post Comment
           </Button>
@@ -70,7 +70,7 @@ export function EventComments({ eventId, canModerate }: EventCommentsProps) {
       {isLoading ? (
         <div className="animate-pulse h-24 rounded-lg bg-gray-100"></div>
       ) : comments.length === 0 ? (
-        <div className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-6 text-center text-sm text-gray-500">
+        <div className="rounded-lg border border-gray-200 bg-gray-50 px-4 py-6 text-center text-sm text-gray-600 dark:text-gray-400">
           No comments yet. Start the event thread here.
         </div>
       ) : (
@@ -85,7 +85,7 @@ export function EventComments({ eventId, canModerate }: EventCommentsProps) {
                     <p className="font-medium text-text">
                       {comment.profiles?.full_name || 'Unknown'}
                     </p>
-                    <p className="text-xs text-gray-500">
+                    <p className="text-xs text-gray-600 dark:text-gray-400">
                       {new Date(comment.created_at).toLocaleString('en-US', {
                         month: 'short',
                         day: 'numeric',
