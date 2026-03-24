@@ -11,7 +11,7 @@ interface ICalEvent {
 /**
  * Format a date for iCal (YYYYMMDDTHHMMSSZ)
  */
-function formatDateForICal(date: Date): string {
+export function formatDateForICal(date: Date): string {
   return date.toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
 }
 
