@@ -23,7 +23,7 @@ export async function fetchOne<T>(
     .single();
 
   if (error) {
-    console.error(`Error fetching ${table}:`, error);
+    console.error(`Supabase Error: Failed to fetch from ${table}:`, error);
     return null;
   }
   return data as T;
@@ -58,7 +58,7 @@ export async function fetchMany<T>(
   const { data, error } = await query;
 
   if (error) {
-    console.error(`Error fetching ${table}:`, error);
+    console.error(`Supabase Error: Failed to fetch from ${table}:`, error);
     return [];
   }
   return data as T[];
@@ -66,11 +66,6 @@ export async function fetchMany<T>(
 
 // Error handling helper
 export function handleSupabaseError(error: unknown, operation: string): Error {
-  if (error instanceof Error) {
-    return error;
-  }
-  if (typeof error === 'object' && error !== null && 'message' in error) {
-    return new Error(`Failed to ${operation}: ${(error as { message: string }).message}`);
-  }
-  return new Error(`Failed to ${operation}`);
+  console.error(`Supabase Error: Failed to ${operation}:`, error);
+  return new Error(`Failed to ${operation}. Please try again later.`);
 }
