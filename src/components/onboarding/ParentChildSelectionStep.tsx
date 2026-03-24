@@ -25,14 +25,16 @@ export function ParentChildSelectionStep({ teamId, onComplete }: ParentChildSele
   const handleComplete = async () => {
     if (!user) return;
 
-    for (const playerId of selectedPlayerIds) {
-      await linkPlayerParent.mutateAsync({
-        teamId,
-        playerId,
-        parentId: user.id,
-        relationship: 'guardian',
-      });
-    }
+    await Promise.all(
+      selectedPlayerIds.map((playerId) =>
+        linkPlayerParent.mutateAsync({
+          teamId,
+          playerId,
+          parentId: user.id,
+          relationship: 'guardian',
+        })
+      )
+    );
 
     onComplete();
   };
