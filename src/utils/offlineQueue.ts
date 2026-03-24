@@ -10,7 +10,7 @@ export interface QueuedOperation {
   status?: 'pending' | 'syncing' | 'failed' | 'completed';
 }
 
-const QUEUE_KEY = 'squad_offline_queue';
+export const QUEUE_KEY = 'squad_offline_queue';
 const MAX_RETRIES = 3;
 
 export class OfflineQueue {
