@@ -36,7 +36,7 @@ function escapeICalText(text: string): string {
 /**
  * Get category/color for event type
  */
-function getCategoryForType(type: string): string {
+export function getCategoryForType(type: string): string {
   switch (type) {
     case 'game':
       return 'GAME';
