@@ -10,6 +10,7 @@ import { EventFormModal } from '../components/events/EventFormModal';
 import { EventComments } from '../components/events/EventComments';
 import { VolunteerSection } from '../components/events/VolunteerSection';
 import { RsvpSection, RsvpList } from '../components/events/RsvpSection';
+import { isSafeExternalUrl } from '../utils/url';
 
 export function EventDetailPage() {
   const { eventId } = useParams<{ eventId: string }>();
@@ -162,7 +163,7 @@ export function EventDetailPage() {
               </svg>
               <div>
                 <p>{event.location}</p>
-                {event.location_url && (
+                {event.location_url && isSafeExternalUrl(event.location_url) && (
                   <a
                     href={event.location_url}
                     target="_blank"
