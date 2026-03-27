@@ -1,0 +1,7 @@
+🧪 [fetchOne Return Single Item Test]
+
+🎯 **What:** The `fetchOne` function in `src/api/supabase.ts` lacked test coverage. A mock test suite was requested to test the Supabase client's happy and error paths using the standard node test runner. The `src/lib/supabase.ts` file was also updated with an environment fallback strategy so native Node.js tests could process the connection securely when `import.meta.env` is unavailable.
+
+📊 **Coverage:** Covered both the successful item retrieval returning `{ data: mockUser, error: null }` and the failure case returning a null data object with an error payload `{ data: null, error: mockError }`, asserting that `console.error` correctly surfaces failures internally.
+
+✨ **Result:** Improved test reliability and confidence without a live Supabase dependency by mocking the `supabase.from().select().eq().single()` chains natively.
