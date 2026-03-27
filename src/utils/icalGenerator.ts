@@ -25,7 +25,7 @@ function generateEventId(event: ICalEvent): string {
 /**
  * Escape special characters in iCal text fields
  */
-function escapeICalText(text: string): string {
+export function escapeICalText(text: string): string {
   return text
     .replace(/\\/g, '\\\\')
     .replace(/;/g, '\\;')
