@@ -1,5 +1,5 @@
-import { supabase } from '../lib/supabase';
-import type { Database } from '../types/database';
+import { supabase } from '../lib/supabase.ts';
+import type { Database } from '../types/database.ts';
 
 // Type aliases for convenience
 export type Tables<T extends keyof Database['public']['Tables']> =
