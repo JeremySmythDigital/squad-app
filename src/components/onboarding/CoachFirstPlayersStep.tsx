@@ -1,22 +1,27 @@
-import { useState } from 'react';
-import { useCreatePlayer } from '../../hooks/usePlayers';
-import { Button, Card } from '../ui';
+import { useState } from "react";
+import { useCreatePlayer } from "../../hooks/usePlayers";
+import { Button, Card } from "../ui";
 
 interface CoachFirstPlayersStepProps {
   teamId: string;
   onComplete: () => void;
 }
 
-export function CoachFirstPlayersStep({ teamId, onComplete }: CoachFirstPlayersStepProps) {
+export function CoachFirstPlayersStep({
+  teamId,
+  onComplete,
+}: CoachFirstPlayersStepProps) {
   const createPlayer = useCreatePlayer();
-  const [names, setNames] = useState(['', '', '']);
+  const [names, setNames] = useState(["", "", ""]);
 
   const filledNames = names.map((name) => name.trim()).filter(Boolean);
 
   const handleSave = async () => {
-    for (const name of filledNames) {
-      await createPlayer.mutateAsync({ team_id: teamId, name });
-    }
+    await Promise.all(
+      filledNames.map((name) =>
+        createPlayer.mutateAsync({ team_id: teamId, name }),
+      ),
+    );
     onComplete();
   };
 
@@ -24,8 +29,12 @@ export function CoachFirstPlayersStep({ teamId, onComplete }: CoachFirstPlayersS
     <Card>
       <div className="space-y-4 p-6">
         <div>
-          <h2 className="text-lg font-bold text-text mb-1">Add your first players</h2>
-          <p className="text-sm text-gray-700 dark:text-gray-300">Add a few players now so parents can link to their children.</p>
+          <h2 className="text-lg font-bold text-text mb-1">
+            Add your first players
+          </h2>
+          <p className="text-sm text-gray-700 dark:text-gray-300">
+            Add a few players now so parents can link to their children.
+          </p>
         </div>
         {names.map((name, index) => (
           <input
